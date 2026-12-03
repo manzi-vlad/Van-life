@@ -1,0 +1,82 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+#first-div{
+    background-color: rgba(255, 247, 237, 1);
+    width: 550px;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    overflow: hidden;
+}
+
+
+#second-div{
+    width: 497px;
+}
+
+
+#back-to-all-vans{
+    margin: 40px 0 40px 0;
+
+}
+
+#van-picture{
+    height: 490px;
+    width: 497px;
+    border-radius: 5px;
+    
+}
+
+
+#simple-btn{
+    margin-top: 30px;
+    background-color: rgba(225, 118, 84, 1);
+    width: 86px;
+    height: 34px;
+    border-radius: 5px;
+    border: 0;
+    color: rgb(255, 255, 255);
+    font-family: sans-serif;
+}
+
+
+
+h2,p{
+    font-family: sans-serif;
+    line-height: 1.5;
+    letter-spacing: 1px;
+    
+}
+
+span{
+    font-size: small;
+}
+
+#rent-this-van{
+    background-color: rgba(225, 118, 84, 1);
+    width: 495px;
+    height: 50px;
+    color: #ffffff;
+    border: 0;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: medium;
+    font-family: sans-serif;
+    margin-bottom: 40px;
+}
+
+
+#myFooter{
+    text-align: center;
+    padding: 31.5px;
+    background-color: rgba(37, 37, 37, 1);
+    color: #FFF7ED;
+    width: 700px;
+}
